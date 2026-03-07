@@ -1,35 +1,31 @@
 # Alakazam
-Android animation made magical
 
-[![Build Status](https://travis-ci.org/Commit451/Alakazam.svg?branch=master)](https://travis-ci.org/Commit451/Alakazam) [![](https://jitpack.io/v/Commit451/Alakazam.svg)](https://jitpack.io/#Commit451/Alakazam)
+Android animation made magical.
 
-# Gradle Dependency
-Add the jitpack url to the project:
-```groovy
-allprojects {
-    repositories {
-        ...
-        maven { url "https://jitpack.io" }
-    }
-}
-```
-then, in your app `build.gradle`
-```groovy
+[![Build](https://github.com/Commit451/Alakazam/actions/workflows/ci.yml/badge.svg)](https://github.com/Commit451/Alakazam/actions/workflows/ci.yml)
+[![Maven Central](https://img.shields.io/maven-central/v/com.commit451/alakazam.svg?label=Maven%20Central)](https://central.sonatype.com/artifact/com.commit451/alakazam)
+
+## Dependency
+
+```gradle
 dependencies {
-    implementation "com.github.Commit451:Alakazam:latest.version.here"
+    implementation "com.commit451:alakazam:latest.version.here"
 }
 ```
 
-# Usage
+## Usage
+
 Lots of prebuilt `ObjectAnimator`s can be accessed via extension methods including:
-- view.widthAnimator()
-- view.heightAnimator()
-- textview.textColorAnimator()
-- view.backgroundColorAnimator()
-- window.statusBarColorAnimator()
-- window.navigationBarColorAnimator()
+
+- `view.widthAnimator()`
+- `view.heightAnimator()`
+- `textview.textColorAnimator()`
+- `view.backgroundColorAnimator()`
+- `window.statusBarColorAnimator()`
+- `window.navigationBarColorAnimator()`
 
 For fading views in and out:
+
 ```kotlin
 icon.fadeOut()
 otherIcon.fadeIn()
